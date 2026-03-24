@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KEssence</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="body-2">
+  <div class="container">
+
+    <!-- LOGIN FORM -->
+    <div id="loginForm" class="form-box active">
+        <h2>Login</h2>
+        <input type="email" id="loginEmail" placeholder="Email" required>
+        <input type="password" id="loginPass" placeholder="Password" required>
+        <button onclick="login()">Login</button>
+        <p>Don't have an account? <a href="#" onclick="showRegister()">Register</a></p>
+    </div>
+
+    <!-- REGISTER FORM -->
+    <div id="registerForm" class="form-box">
+        <h2>Register</h2>
+        <input type="text" id="regName" placeholder="Name" required>
+        <input type="email" id="regEmail" placeholder="Email" required>
+        <input type="password" id="regPass" placeholder="Password" required>
+        <select id="role" required>
+            <option value="">Select Role</option>
+            <option value="Buyer">Buyer</option>
+            <option value="Seller">Seller</option>
+        </select>
+        <button onclick="register()">Register</button>
+        <p>Already have an account? <a href="#" onclick="showLogin()">Login</a></p>
+    </div>
+
+  </div>
+</div>
+
+<script>
+// SWITCH FORMS
+function showRegister() {
+    document.getElementById("loginForm").classList.remove("active");
+    document.getElementById("registerForm").classList.add("active");
+}
+
+function showLogin() {
+    document.getElementById("registerForm").classList.remove("active");
+    document.getElementById("loginForm").classList.add("active");
+}
+
+// REGISTER
+function register() {
+    let name = document.getElementById("regName").value;
+    let email = document.getElementById("regEmail").value;
+    let pass = document.getElementById("regPass").value;
+    let role = document.getElementById("role").value;
+
+    if(name === "" || email === "" || pass === "" || role === ""){
+        alert("Fill all fields!");
+        return;
+    }
+
+    let user = { name, password: pass, role };
+    localStorage.setItem(email, JSON.stringify(user));
+
+    alert("Registered successfully!");
+    showLogin();
+}
+
+// LOGIN
+function login() {
+    let email = document.getElementById("loginEmail").value;
+    let pass = document.getElementById("loginPass").value;
+
+    let user = localStorage.getItem(email);
+    if(user === null){
+        alert("User not found!");
+        return;
+    }
+
+    let data = JSON.parse(user);
+    if(data.password === pass){
+        alert("Login successful! Welcome " + data.name);
+        if(data.role === "Buyer"){
+            window.location.href = "homepage.html";
+        } else {
+            window.location.href = "seller_page.html";
+        }
+    } else {
+        alert("Wrong password!");
+    }
+}
+</script>
+
+</body>
+</html>

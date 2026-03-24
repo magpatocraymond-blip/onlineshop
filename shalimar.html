@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KEssence</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="navbar">
+            <div class="logo">
+                <img src="logo.png" width="125px">
+            </div>
+            <nav>
+                <ul id="MenuItems">
+                    <li><a href="Homepage.html">Home</a></li>
+                    <li><a href="Products.html">Products</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About us</a></li>
+                </ul>   
+            </nav>
+            <img src="cart.png" width="30px" height="30px">
+            <img src="menu.png" class="menu-icon" onclick="menutoggle()">
+        </div>
+    </div>
+    <div class="small-container single-product">
+        <div class="row">
+            <div class="col-2">
+                <img src="shalimar.png.jpg" width="100%" id="ProductImg">
+                <div class="small-img-row">
+                    <div class="smal-img">
+                        <img src="shalimar.png.jpg" width="100%"class="small-img">
+                    </div>
+                     <div class="SmallImg">
+                        <img src="shalimar2.png.jpg" width="100%"class="small-img">
+                    </div>
+                     <div class="SmallImg">
+                        <img src="shalimar3.png.jpg" width="100%"class="small-img">
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="col-2">
+                <p>Home / Guerlain</p>
+                <h1>Shalimar</h1>
+                <h4>$50.99</h4>
+                
+                 <a href="checkout.html?name=Shalimar&price=50.99&img=shalimar.png.jpg" class="btn">Buy Now</a>
+                <h3>Product Details</h3>
+                <p>Guerlain perfume is a legendary French fragrance house established in 1828, defined by luxurious, high-quality ingredients, innovative chemistry, and a signature blend of floral, powdery, and vanilla notes known as the "Guerlinade". Known for creating timeless classics like Shalimar and Mitsouko,
+                    the house combines artistic, opulent scents with distinctive, historically significant bottles.</p>
+            </div>
+        </div>
+    </div>
+<!----title-->
+<div class="small-container">
+    <div class="row row-2">
+        <h2>Related Products</h2>
+        <P>View more</P>
+    </div>
+</div>
+<!---products-->
+<div class="small-container">
+    <div class="row">
+        <div class="col-4">
+                <a href="product-details.html">
+                <img src="meros.png">
+                </a>
+                <h4>Eros</h4>
+            <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+            </div>
+            <p>$80.00</p>
+        </div>
+        <div class="col-4">
+            <a href="explore.html">
+                <img src="explorer.png.jpg">
+                </a>
+            <h4>Explore</h4>
+            <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-half-o"></i>
+                <i class="fa fa-star-o"></i>
+            </div>
+            <p>$70.00</p>
+        </div>
+        <div class="col-4">
+            <a href="energy.html">
+                <img src="m-energy.png">
+                </a>
+                <h4>Energy</h4>
+            <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-o"></i>
+            </div>
+            <p>$79.00</p>
+        </div>
+        <div class="col-4">
+        <a href="greed.html">
+                <img src="greed.png.jpg">
+                </a>
+                <h4>Creed</h4>
+                <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-o"></i>
+                <i class="fa fa-star-o"></i>
+                </div>
+                <p>$60.99</p>
+        </div>
+    </div>
+</div>
+
+<!---footer-->
+<div class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-col-1">
+                <h3>Download Our Apps</h3>
+                <p>Download App For Android and ios mobile phone.</p>
+                <div class="app-logo">
+                    <img src="play.png">
+                    <img src="app.png">
+                </div>
+            </div>
+            <div class="footer-col-2">
+                <img src="logo.png">
+                <p>Our Purpose is to Sustainably Make the Pleasure and Benefits of Fragrance Accessible to the Many.</p>
+            </div>
+            <div class="footer-col-3">
+                <h3>Useful links</h3>
+                <ul>
+                    <li>Coupons</li>
+                    <li>Blog Post</li>
+                    <li>Join Affiliate</li>
+                </ul>
+            </div>
+            <div class="footer-col-4">
+                <h3>Follow us</h3>
+                <ul>
+                    <li>Facebook</li>
+                    <li>Instagram</li>
+                    <li>Tiktok</li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">Copyright 2026 - Frangrance</p>
+    </div>
+</div>
+
+<script src="toggle menu and product calculation.js"></script>
+ <script src="gallery.js"></script>      
+
+
+</body>
+</html>
